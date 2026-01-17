@@ -7,3 +7,5 @@ Route::get('/', function () {
 });
 
 Route::livewire('/counter','pages::counter');
+
+Route::livewire('/search', 'search');
