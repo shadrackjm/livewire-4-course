@@ -72,7 +72,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     wire:model.blur="form.first_name"
                                     type="text" 
                                     id="first_name"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.first_name')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -88,7 +88,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     wire:model.blur="form.last_name"
                                     type="text" 
                                     id="last_name"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.last_name')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -104,7 +104,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     wire:model.blur="form.email"
                                     type="email" 
                                     id="email"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.email')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -120,7 +120,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     wire:model="form.phone"
                                     type="text" 
                                     id="phone"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.phone')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -146,7 +146,7 @@ new #[Title('Edit Employee')] class extends Component {
                                 <select 
                                     wire:model="form.department"
                                     id="department"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                     <option value="">Select Department</option>
                                     @foreach($departments as $dept)
@@ -166,7 +166,7 @@ new #[Title('Edit Employee')] class extends Component {
                                 <select 
                                     wire:model="form.position"
                                     id="position"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                     <option value="">Select Position</option>
                                     @foreach($positions as $pos)
@@ -188,7 +188,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     type="number" 
                                     id="salary"
                                     step="0.01"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.salary')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -204,7 +204,7 @@ new #[Title('Edit Employee')] class extends Component {
                                     wire:model="form.hire_date"
                                     type="date" 
                                     id="hire_date"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                 @error('form.hire_date')
                                     <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
@@ -219,7 +219,7 @@ new #[Title('Edit Employee')] class extends Component {
                                 <select 
                                     wire:model="form.status"
                                     id="status"
-                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"
+                                    class="py-2.5 sm:py-3 px-4 block w-full border-gray-200 rounded-lg sm:text-sm focus:border-blue-500 focus:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:placeholder-neutral-500 dark:focus:ring-neutral-600"
                                 >
                                     <option value="active">Active</option>
                                     <option value="inactive">Inactive</option>
